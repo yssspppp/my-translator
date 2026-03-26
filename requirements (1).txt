@@ -1,0 +1,7 @@
+streamlit
+PyPDF2
+googletrans==3.1.0a0
+fpdf2
+httpx==0.13.3
+httpcore==0.9.1
+h11==0.9.0
